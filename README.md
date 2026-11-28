@@ -18,16 +18,16 @@ Built with **Streamlit + SentenceTransformers + FAISS + Hugging Face Transformer
 
 ```mermaid
 flowchart LR
-    A["📤 PDF Upload"] --> B["📝 Text Extraction\n(PyMuPDF)"]
-    B --> C["✂️ Chunking\n(configurable size/overlap)"]
-    C --> D["🧠 Embedding\n(SentenceTransformer)"]
-    D --> E["📦 FAISS Index\n(Inner Product)"]
+    A[" PDF Upload"] --> B[" Text Extraction\n(PyMuPDF)"]
+    B --> C[" Chunking\n(configurable size/overlap)"]
+    C --> D[" Embedding\n(SentenceTransformer)"]
+    D --> E[" FAISS Index\n(Inner Product)"]
 
-    F["❓ User Query"] --> G["🧠 Query Embedding"]
+    F[" User Query"] --> G[" Query Embedding"]
     G --> E
-    E --> H["🔍 Top-K Retrieval"]
-    H --> I["🤖 Extractive QA\n(BERT/DistilBERT)"]
-    I --> J["💡 Answer + Sources"]
+    E --> H[" Top-K Retrieval"]
+    H --> I[" Extractive QA\n(BERT/DistilBERT)"]
+    I --> J[" Answer + Sources"]
 ```
 
 ## Project Structure
